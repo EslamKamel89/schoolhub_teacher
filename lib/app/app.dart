@@ -12,6 +12,7 @@ import 'package:eschool_teacher/data/repositories/chatRepository.dart';
 import 'package:eschool_teacher/data/repositories/settingsRepository.dart';
 import 'package:eschool_teacher/data/repositories/systemInfoRepository.dart';
 import 'package:eschool_teacher/data/repositories/teacherRepository.dart';
+import 'package:eschool_teacher/firebase_options.dart';
 import 'package:eschool_teacher/ui/styles/colors.dart';
 import 'package:eschool_teacher/utils/appLanguages.dart';
 import 'package:eschool_teacher/utils/hiveBoxKeys.dart';
@@ -53,7 +54,7 @@ Future<void> initializeApp() async {
     ),
   );
 
-  // await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   // await Firebase.initializeApp();
 
   // Pass all uncaught "fatal" errors from the framework to Crashlytics
